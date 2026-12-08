@@ -1,6 +1,6 @@
 ---
 name: wiredag
-description: Build, run, fork, and audit polyglot layered experiment DAGs with content-addressable caching, Apache Arrow zero-copy dataflow, and 4-layer data-leakage & cross-language contract diagnostics.
+description: Build, run, fork, and audit polyglot layered experiment DAGs with content-addressable caching, Apache Arrow columnar dataflow, and 4-layer data-leakage & cross-language contract diagnostics.
 ---
 
 # WireDag Agent Skill
@@ -33,7 +33,7 @@ Use WireDag MCP tools whenever the user wants to design, inspect, debug, optimiz
 
 ### 4. Heal Red `FAILED` Nodes Without Re-running Completed Upstream
 1. Call `wiredag_failure_context(nodeId)` to fetch the error traceback, source directory, and suspect/null/outlier row slices from upstream CAS inputs.
-2. Fix the bug, verify with `wiredag_replay_diff(nodeId)`, and call `wiredag_run` — upstream `CACHED` nodes skip in `0.0s` and Early Cutoff stops redundant downstream recomputation automatically.
+2. Fix the bug, verify with `wiredag_replay_diff(nodeId)`, and call `wiredag_run` — upstream `CACHED` nodes skip in `0.0s` and Early Cutoff stops redundant downstream recomputation automatically. If `wiredag_run` returns `status: "running"` (runs longer than `waitSeconds`, default `25s`), poll with `wiredag_run_status({ runId, waitSeconds: 10 })` (or pass `cancel: true` to stop it) instead of starting a duplicate run.
 3. An error starting with `CONTRACT_VIOLATION` means the module ran but wrote something other than what its `module.yaml` declares (a missing column, a wrong type, a null in a `nullable: false` column). Nothing was cached and nothing downstream ran. Decide which side is wrong, the code or the contract, and change that one.
 
 ### 5. Explain a Rerun, Force One, and Lock Shared Modules
@@ -44,7 +44,7 @@ Use WireDag MCP tools whenever the user wants to design, inspect, debug, optimiz
 
 ## Local Canvas & MCP Setup
 
-The local WireDag `stdio` MCP server (`wiredag_inspect_dag`, `wiredag_search`, `wiredag_module_card`, `wiredag_pack_init`, `wiredag_smoke_test`, `wiredag_fork`, `wiredag_replay_diff`, `wiredag_diagnose`, `wiredag_propose_patch`, `wiredag_failure_context`, `wiredag_run`, `wiredag_lock`, `wiredag_open`) and the interactive experiment DAG canvas ship via `wiredag-mcp` on npm and inside `packages/claude-mod`.
+The local WireDag `stdio` MCP server (`wiredag_inspect_dag`, `wiredag_search`, `wiredag_module_card`, `wiredag_pack_init`, `wiredag_smoke_test`, `wiredag_fork`, `wiredag_replay_diff`, `wiredag_diagnose`, `wiredag_propose_patch`, `wiredag_failure_context`, `wiredag_run`, `wiredag_run_status`, `wiredag_lock`, `wiredag_open`) and the interactive experiment DAG canvas ship via `wiredag-mcp` on npm and inside `packages/claude-mod`.
 
 - **Claude Code / Cursor**: run `npx -y wiredag-mcp@latest install --claude` (or `--cursor`) in your workspace, or load `packages/claude-mod` with `claude --plugin-dir`.
 - **Any other MCP client**: add a `stdio` server with command `npx` and arguments `["-y", "wiredag-mcp@latest", "mcp"]`.
