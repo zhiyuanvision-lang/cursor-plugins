@@ -44,5 +44,6 @@
   ],
   "skills": "./skills",
   "repository": "https://github.com/zhiyuanvision-lang/WarmPass",
+  "mcpServers": "./mcp.json",
   "logo": "assets/logo.png"
 }

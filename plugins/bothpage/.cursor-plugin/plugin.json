@@ -24,5 +24,11 @@
     "bothpage"
   ],
   "skills": "./skills",
+  "mcpServers": "./mcp.json",
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
   "logo": "assets/logo.png"
 }

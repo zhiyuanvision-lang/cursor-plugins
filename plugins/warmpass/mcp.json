@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "warmpass": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "warmpass-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}
