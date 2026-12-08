@@ -1,0 +1,35 @@
+{
+  "name": "keepfix",
+  "displayName": "Bugfix Regression Guard · KeepFix",
+  "version": "0.1.0",
+  "description": "Keep every bug fix alive: pin historical bugfixes to your AST and stop AI coding agents from accidentally deleting edge-case guards during refactors. Works with DeepSeek Harness, Cursor, Claude Code & VS Code.",
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/keepfix.html",
+  "repository": "https://github.com/zhiyuanvision-lang/KeepFix",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": [
+    "regression",
+    "bugfix",
+    "ai guardrail",
+    "git blame",
+    "refactoring",
+    "coding agent",
+    "deepseek",
+    "deepseek harness",
+    "cursor",
+    "claude code",
+    "mcp",
+    "防误删",
+    "防回归",
+    "代码重构",
+    "守修",
+    "keepfix"
+  ],
+  "logo": "assets/logo.png",
+  "skills": "./skills",
+  "mcpServers": "./mcp.json"
+}

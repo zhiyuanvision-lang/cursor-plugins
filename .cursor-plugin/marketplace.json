@@ -1,0 +1,42 @@
+{
+  "name": "zhiyuanvision-plugins",
+  "owner": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com"
+  },
+  "metadata": {
+    "description": "Local-first tools for AI coding agents by Zhiyuan Vision: session memory, code review, bugfix guards, Markdown mind maps, notes and workflow DAGs."
+  },
+  "plugins": [
+    {
+      "name": "bothpage",
+      "source": "./plugins/bothpage",
+      "description": "Local Markdown + Git notes co-maintained by developers, ML researchers & AI agents. Unlike cloud docs (Notion/Docs) cut off from your IDE, agents auto-recall context & distill 30s-read insights."
+    },
+    {
+      "name": "claimdiff",
+      "source": "./plugins/claimdiff",
+      "description": "Git diff & AI code review built for coding agents: group massive multi-file git diffs by feature, catch unimplemented claims and silent edits 100% locally, then commit, revert, or send feedback one feature at a time."
+    },
+    {
+      "name": "inkmap",
+      "source": "./plugins/inkmap",
+      "description": "Turn long, messy AI Markdown into a clear, editable mind map, visual Mermaid flowchart & clipboard paste-image (.assets/) MCP App."
+    },
+    {
+      "name": "keepfix",
+      "source": "./plugins/keepfix",
+      "description": "Keep every bug fix alive: pin historical bugfixes to your AST and stop AI coding agents from accidentally deleting edge-case guards during refactors. Works with DeepSeek Harness, Cursor, Claude Code & VS Code."
+    },
+    {
+      "name": "warmpass",
+      "source": "./plugins/warmpass",
+      "description": "AI context & session memory across Cursor, Claude Code, Codex & VS Code: skip cold starts and 100k-token chat pastes by distilling local logs into <1,500-token capsules so your next agent resumes instantly, 100% locally."
+    },
+    {
+      "name": "wiredag",
+      "source": "./plugins/wiredag",
+      "description": "Wire polyglot modules into layered experiment DAGs with smart caching, visual status tracking, and AI agent bug & data-leakage auditing."
+    }
+  ]
+}
