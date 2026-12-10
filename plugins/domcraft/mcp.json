@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "domcraft": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "domcraft-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}

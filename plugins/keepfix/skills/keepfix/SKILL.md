@@ -7,6 +7,12 @@ description: Guard load-bearing historical bugfixes against accidental AI regres
 
 > **Keep every bug fix alive.** Never tear down Chesterton's fence without knowing why it was built.
 
+## Requirements and Limits
+
+- **Project folder**: guards live in `.keepfix/seals.jsonl` inside the project. When calling KeepFix tools, pass `repo` as the absolute path of the folder that holds the code.
+- **Git is recommended, not required**: hints, check, seal and rebind also work in a plain folder; without Git a check compares every active guard with the current files, and there is no diff. Scanning history, the review panel and commit hooks need a Git repository.
+- **No ledger or no matching guard** is a normal result. Say so; do not invent guards to have something to check, and do not run `git init` without asking the user.
+
 ## Workflow Rules for Coding Agents
 
 1. **Before Refactoring or Simplifying Code**:

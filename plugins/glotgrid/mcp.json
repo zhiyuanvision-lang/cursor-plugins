@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "glotgrid": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "glotgrid-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}

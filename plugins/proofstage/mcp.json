@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "proofstage": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "proofstage-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}

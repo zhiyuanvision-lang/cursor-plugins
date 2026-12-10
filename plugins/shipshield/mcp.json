@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "shipshield": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "shipshield-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}

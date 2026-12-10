@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "pactpulse": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "pactpulse-mcp@latest",
+        "mcp"
+      ]
+    }
+  }
+}

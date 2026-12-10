@@ -9,6 +9,11 @@
   },
   "plugins": [
     {
+      "name": "archlens",
+      "source": "./plugins/archlens",
+      "description": "Codebase architecture graph, N-hop refactor blast radius, Tarjan SCC cycle & layer-violation audit, and PageRank onboarding tour for TypeScript, Python, Go & Rust — 100% locally."
+    },
+    {
       "name": "bothpage",
       "source": "./plugins/bothpage",
       "description": "Local Markdown + Git notes co-maintained by developers, ML researchers & AI agents. Unlike cloud docs (Notion/Docs) cut off from your IDE, agents auto-recall context & distill 30s-read insights."
@@ -19,6 +24,16 @@
       "description": "Git diff & AI code review built for coding agents: group massive multi-file git diffs by feature, catch unimplemented claims and silent edits 100% locally, then commit, revert, or send feedback one feature at a time."
     },
     {
+      "name": "domcraft",
+      "source": "./plugins/domcraft",
+      "description": "Visual UI craft linter, exact sRGB WCAG contrast auditor, HTML/JSX/Vue/CSS source locator, and 10 commercial design system presets that compile <domcraft_patch> diffs locally at zero LLM cost."
+    },
+    {
+      "name": "glotgrid",
+      "source": "./plugins/glotgrid",
+      "description": "Local-first i18n ally matrix, hardcoded string scanner & 6-gate locale sync for Cursor, Claude Code, Codex & VS Code. Audit JSON, YAML, ARB, XCStrings & XML in <1,500-token glossary-locked batches."
+    },
+    {
       "name": "inkmap",
       "source": "./plugins/inkmap",
       "description": "Turn long, messy AI Markdown into a clear, editable mind map, visual Mermaid flowchart & clipboard paste-image (.assets/) MCP App."
@@ -27,6 +42,31 @@
       "name": "keepfix",
       "source": "./plugins/keepfix",
       "description": "AI refactor & bugfix regression guard: coding agents routinely delete odd-looking edge-case fixes during refactors. KeepFix mines Git bugfixes, warns agents before edits, and flags broken guards inline in your IDE—100% locally."
+    },
+    {
+      "name": "pactpulse",
+      "source": "./plugins/pactpulse",
+      "description": "Local-first API client, 3-way OpenAPI 3.x contract drift detector (Backend ↔ OpenAPI ↔ Frontend), .http/SSE runner with secret masking, and deterministic 127.0.0.1 mock server for Cursor, Claude Code, Codex, VS Code & dsh."
+    },
+    {
+      "name": "proofstage",
+      "source": "./plugins/proofstage",
+      "description": "Local visual regression diffing (PNG YIQ + bounding boxes), Playwright journey compiler, DOM selector healer, and trace root-cause PR proof for Cursor, Claude Code, Codex & VS Code — 100% locally."
+    },
+    {
+      "name": "schemadock",
+      "source": "./plugins/schemadock",
+      "description": "Local database GUI, ER diagram, migration risk audit (0-100 score), and SQLite savepoint dry-run sandbox for SQL DDL, Prisma, and Drizzle ORM across Cursor, Claude Code, Codex, DeepSeek Harness, VS Code, and Antigravity."
+    },
+    {
+      "name": "sheetforge",
+      "source": "./plugins/sheetforge",
+      "description": "Local data wrangler, <800-token statistical profiler, N:M join invariant audit ledger, real .xlsx formula engine, and SVG BI studio for CSV, TSV, JSONL, Markdown & Excel across Cursor, Claude Code, Codex, DSH & VS Code."
+    },
+    {
+      "name": "shipshield",
+      "source": "./plugins/shipshield",
+      "description": "Pre-flight code security, redacted secret scanning, AI slopsquatting supply-chain gate, CWE SAST, and CycloneDX SBOM compliance across Cursor, Claude Code, Codex, DeepSeek Harness, VS Code, and Antigravity, 100% locally."
     },
     {
       "name": "warmpass",

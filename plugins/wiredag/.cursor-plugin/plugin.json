@@ -1,9 +1,10 @@
 {
   "name": "wiredag",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "logo": "assets/logo.png",
   "skills": "./skills",
   "mcpServers": "./mcp.json",
+  "commands": "./commands",
   "displayName": "Visual Modular Workflow & DAG · WireDag",
   "description": "Visual modular workflow & polyglot DAG for coding agents: skip fragile glue scripts and full reruns. Wire SQL, Python, C++, Rust, Go & Shell modules with 0.0s Arrow caching, 1s A/B replay, and contract/leakage checks—100% locally.",
   "author": {
