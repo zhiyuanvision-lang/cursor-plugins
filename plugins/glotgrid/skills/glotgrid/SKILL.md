@@ -3,7 +3,7 @@ name: glotgrid
 description: Audit multi-format i18n locale matrices across 6 release gates, scan TSX/JSX/Vue/HTML UI source for hardcoded strings, prepare <1,500-token glossary-locked translation batches, and validate round-trip locale writeback.
 ---
 
-# i18n Ally Matrix & Locale Sync · GlotGrid
+# i18n Missing Keys & Locale Sync · GlotGrid
 
 GlotGrid audits localization files across **JSON**, **YAML**, **VS Code `package.nls*.json`**, **DeepSeek Harness `locale/*.json`**, **Flutter `.arb`**, **Apple `.xcstrings`**, and **Android `strings.xml`**, scoring every release `0–100` with zero cloud LLM cost.
 
@@ -19,10 +19,11 @@ GlotGrid audits localization files across **JSON**, **YAML**, **VS Code `package
 
 3. **Prepare `<1,500`-Token Glossary-Locked Batches (`glotgrid_prepare_batch`)**:
    - Call `glotgrid_prepare_batch` with `{ "workspaceDir": "<absolute path>", "targetLocales": [...] }` to receive compact `<glotgrid_batch>` chunks with required placeholders, char budgets, and glossary locks.
+   - If the project has rules, pass them as `"budgets": {"cart.save": 15}` and `"glossary": [{"term": "MapleCart", "forbidden": ["AhornKorb"]}]`. Rules are not stored: pass the same ones to `glotgrid_audit`, `glotgrid_prepare_batch` and `glotgrid_apply_translations`.
 
 4. **Validate & Apply Translations (`glotgrid_apply_translations`)**:
    - Translate each chunk while preserving every placeholder (`{name}`, `{{count}}`, `%s`, `%d`, `$1`, `<0>...</0>`, `%KEY%`) and glossary term verbatim.
-   - Call `glotgrid_apply_translations` with `{ "workspaceDir": "<absolute path>", "translations": [...] }`. GlotGrid validates all constraints before writing back to disk and updating `.glotgrid-lock.json`.
+   - Call `glotgrid_apply_translations` with `{ "workspaceDir": "<absolute path>", "translations": [...] }` plus the same `budgets` and `glossary`. GlotGrid validates all constraints before writing back to disk and updating `.glotgrid-lock.json`.
 
 5. **Visual Studio (`glotgrid_open`)**:
    - Call `glotgrid_open` to launch or reuse the local Localization Studio UI (`127.0.0.1`) for interactive heatmap & side-by-side matrix editing.

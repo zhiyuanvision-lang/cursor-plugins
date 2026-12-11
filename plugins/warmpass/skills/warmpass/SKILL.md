@@ -3,7 +3,7 @@ name: warmpass
 description: Rescue and inject live cross-agent coding or ML research handoff capsules (< 1,500 tokens) when switching between Cursor, Claude Code, Codex, DeepSeek Harness (dsh), VS Code, and Antigravity. Use when the user asks to continue interrupted work from another IDE/agent, recover after a 429 rate limit, or pull a WarmPass handoff capsule.
 ---
 
-# AI Context & Session Memory · WarmPass
+# AI Chat History & Session Handoff · WarmPass
 
 WarmPass rescues interrupted coding or ML experiment sessions from local read-only logs across **Cursor**, **Claude Code**, **Codex**, **DeepSeek Harness (`dsh`)**, **VS Code**, and **Google Antigravity**, distilling them locally with cross-hop anchor merging into a high-signal `<warmpass_handoff>` block (`< 1,500 Tokens`) and negative-knowledge (`deadEnds`) protection.
 

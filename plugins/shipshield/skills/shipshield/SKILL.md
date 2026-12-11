@@ -3,7 +3,7 @@ name: shipshield
 description: Run a local pre-flight code security, redacted secret scanning, AI slopsquatting supply-chain gate, CWE-mapped SAST audit, and CycloneDX SBOM copyleft compliance check before releasing or pushing code.
 ---
 
-# Code Security, SAST & SBOM · ShipShield
+# Secret Scan & SBOM License Check · ShipShield
 
 Use the `shipshield` MCP tools whenever the user asks to audit a repository, check for leaked secrets, verify dependencies against AI slopsquatting, inspect CWE vulnerabilities in AI-generated code, or generate a pre-flight release readiness certificate:
 

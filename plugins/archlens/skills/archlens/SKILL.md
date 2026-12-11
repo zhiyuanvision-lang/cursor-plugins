@@ -3,7 +3,7 @@ name: archlens
 description: Map codebase dependency graphs, compute N-hop refactor blast radius (affected callers, HTTP routes, DB tables, covering tests), audit Tarjan SCC circular dependencies and layer violations, and generate 5-step centrality onboarding tours. Use before refactoring shared modules or exploring unfamiliar repositories.
 ---
 
-# Codebase Graph & Blast · ArchLens
+# Codebase Graph & Blast Radius · ArchLens
 
 Use the `archlens` MCP server tools (`archlens_index`, `archlens_blast_radius`, `archlens_audit_architecture`, `archlens_onboarding_tour`, `archlens_open`) before refactoring shared modules or answering architectural questions:
 

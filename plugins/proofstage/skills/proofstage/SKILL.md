@@ -3,7 +3,7 @@ name: proofstage
 description: Visual regression diffing (pure-TS PNG YIQ + bounding boxes), YAML/JSON user-journey to Playwright .spec.ts compilation, DOM selector healing against updated HTML, and failure trace root-cause correlation. Use whenever the user asks to compare UI screenshots, write or fix Playwright E2E tests, heal broken selectors, or generate a PR acceptance proof.
 ---
 
-# Visual QA, E2E & Regression · ProofStage
+# Visual Regression & E2E Testing · ProofStage
 
 ProofStage turns visual regression checks, E2E user journeys, DOM selector repairs, and runtime failure traces into deterministic local engineering proofs — 100% offline on Node.js >= 24 with zero cloud screenshot uploads or LLM calls.
 

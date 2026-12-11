@@ -3,7 +3,7 @@ name: schemadock
 description: Inspect SQL/Prisma/Drizzle schemas into ER graphs, audit SQL migrations for safety (0-100 score + expand-and-contract SQL), dry-run candidate SQL/DML in a rolled-back node:sqlite savepoint sandbox, and generate FK-topological seed data. Use whenever the user asks to visualize database tables, review a migration, test SQL safely, or seed test rows.
 ---
 
-# Database GUI, ER Diagram & SQL Guard · SchemaDock
+# ER Diagram & SQL Migration Risk · SchemaDock
 
 SchemaDock turns database schemas and migrations into verifiable local engineering artifacts — ER graphs, migration safety scores (`0..100`), transactional `node:sqlite` savepoint dry-runs with `EXPLAIN QUERY PLAN` scan diagnostics, and FK-ordered seed data — 100% locally with zero cloud or database connection risk.
 

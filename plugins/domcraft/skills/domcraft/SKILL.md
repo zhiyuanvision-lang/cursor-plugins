@@ -3,7 +3,7 @@ name: domcraft
 description: Audit frontend HTML/JSX/Vue/CSS with 12 anti-AI-slop & WCAG contrast rules, locate DOM nodes to exact file:line:col, generate DESIGN.md from 10 commercial presets, and compile <domcraft_patch> diffs locally.
 ---
 
-# Visual UI Editor & Design System · DomCraft
+# AI Slop UI Linter & WCAG Contrast · DomCraft
 
 Use DomCraft whenever the user wants to polish AI-generated UI, eliminate AI slop, verify WCAG AA contrast, enforce a commercial design system (`DESIGN.md`), or locate/edit exact DOM elements in source files.
 

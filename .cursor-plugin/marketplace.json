@@ -11,27 +11,27 @@
     {
       "name": "archlens",
       "source": "./plugins/archlens",
-      "description": "Codebase architecture graph, N-hop refactor blast radius, Tarjan SCC cycle & layer-violation audit, and PageRank onboarding tour for TypeScript, Python, Go & Rust — 100% locally."
+      "description": "Codebase graph & blast radius: map the dependency graph of TypeScript, JavaScript, Python, Go & Rust repos, run impact analysis before a refactor (callers, routes, tests), find circular dependency cycles and layer violations. 100% local."
     },
     {
       "name": "bothpage",
       "source": "./plugins/bothpage",
-      "description": "Local Markdown + Git notes co-maintained by developers, ML researchers & AI agents. Unlike cloud docs (Notion/Docs) cut off from your IDE, agents auto-recall context & distill 30s-read insights."
+      "description": "AI notes, todos & daily journal: capture Markdown notes in 30 seconds, track todo progress, keep a diary or work log, make a weekly report, and ask to find any note. Works with Claude Code, Cursor, Codex & VS Code. Local Markdown + Git."
     },
     {
       "name": "claimdiff",
       "source": "./plugins/claimdiff",
-      "description": "Git diff & AI code review built for coding agents: group massive multi-file git diffs by feature, catch unimplemented claims and silent edits 100% locally, then commit, revert, or send feedback one feature at a time."
+      "description": "Git diff review & split commit: review AI changes by feature across multi-file git diffs, flag claims with no code and silent edits, then commit or revert one feature at a time. AI code review for Cursor, Claude Code & VS Code, 100% local."
     },
     {
       "name": "domcraft",
       "source": "./plugins/domcraft",
-      "description": "Visual UI craft linter, exact sRGB WCAG contrast auditor, HTML/JSX/Vue/CSS source locator, and 10 commercial design system presets that compile <domcraft_patch> diffs locally at zero LLM cost."
+      "description": "AI slop UI linter & WCAG contrast: audit HTML, JSX, Vue and CSS with 12 local rules (purple gradients, neon glow, off-grid spacing), get contrast fixes, locate elements to file:line, apply 10 design system presets. No LLM calls."
     },
     {
       "name": "glotgrid",
       "source": "./plugins/glotgrid",
-      "description": "Local-first i18n ally matrix, hardcoded string scanner & 6-gate locale sync for Cursor, Claude Code, Codex & VS Code. Audit JSON, YAML, ARB, XCStrings & XML in <1,500-token glossary-locked batches."
+      "description": "i18n missing keys and locale sync: find missing translations, broken placeholders and hardcoded strings in JSON, YAML, Flutter ARB, .xcstrings and strings.xml, then let your AI agent translate gaps in batches. Local, in VS Code and Cursor."
     },
     {
       "name": "inkmap",
@@ -41,42 +41,42 @@
     {
       "name": "keepfix",
       "source": "./plugins/keepfix",
-      "description": "AI refactor & bugfix regression guard: coding agents routinely delete odd-looking edge-case fixes during refactors. KeepFix mines Git bugfixes, warns agents before edits, and flags broken guards inline in your IDE—100% locally."
+      "description": "AI refactor & regression guard: stop coding agents deleting old bug fixes in a refactor. Mines surviving Git bugfixes, warns the agent before edits, flags deleted or reordered fixes inline in VS Code, Cursor & Claude Code. 100% local."
     },
     {
       "name": "pactpulse",
       "source": "./plugins/pactpulse",
-      "description": "Local-first API client, 3-way OpenAPI 3.x contract drift detector (Backend ↔ OpenAPI ↔ Frontend), .http/SSE runner with secret masking, and deterministic 127.0.0.1 mock server for Cursor, Claude Code, Codex, VS Code & dsh."
+      "description": "API contract drift & OpenAPI mock: compare backend routes, OpenAPI 3.x specs and frontend fetch/axios calls for 7 kinds of API mismatch, send .http and SSE requests in a local API client, and run a 127.0.0.1 mock server. 100% local."
     },
     {
       "name": "proofstage",
       "source": "./plugins/proofstage",
-      "description": "Local visual regression diffing (PNG YIQ + bounding boxes), Playwright journey compiler, DOM selector healer, and trace root-cause PR proof for Cursor, Claude Code, Codex & VS Code — 100% locally."
+      "description": "Visual regression & E2E testing: screenshot diff two PNGs with changed regions boxed, compile user journeys into Playwright test code, run selector healing on broken locators, and tie 4xx/5xx errors to steps in a PR report. 100% local."
     },
     {
       "name": "schemadock",
       "source": "./plugins/schemadock",
-      "description": "Local database GUI, ER diagram, migration risk audit (0-100 score), and SQLite savepoint dry-run sandbox for SQL DDL, Prisma, and Drizzle ORM across Cursor, Claude Code, Codex, DeepSeek Harness, VS Code, and Antigravity."
+      "description": "ER diagram & SQL migration risk: draw a database ER diagram from SQL, Prisma or Drizzle schemas, score migrations 0-100 for dropped columns, table locks and missing FK indexes, dry-run SQL in a SQL sandbox, make seed data. 100% local."
     },
     {
       "name": "sheetforge",
       "source": "./plugins/sheetforge",
-      "description": "Local data wrangler, <800-token statistical profiler, N:M join invariant audit ledger, real .xlsx formula engine, and SVG BI studio for CSV, TSV, JSONL, Markdown & Excel across Cursor, Claude Code, Codex, DSH & VS Code."
+      "description": "Excel data cleaning and pivot table: dedupe, fill blanks and filter CSV, JSONL and .xlsx files, join tables with fan-out and sum checks, export Excel with live formulas or SVG charts. Local data wrangler for Cursor, Claude Code, VS Code."
     },
     {
       "name": "shipshield",
       "source": "./plugins/shipshield",
-      "description": "Pre-flight code security, redacted secret scanning, AI slopsquatting supply-chain gate, CWE SAST, and CycloneDX SBOM compliance across Cursor, Claude Code, Codex, DeepSeek Harness, VS Code, and Antigravity, 100% locally."
+      "description": "Secret scan and SBOM license check: flag leaked API keys (redacted), slopsquatting and typosquatting packages, CWE SAST issues and GPL risks; export a CycloneDX SBOM. Local secret scanner and code security for Cursor, Claude Code, VS Code."
     },
     {
       "name": "warmpass",
       "source": "./plugins/warmpass",
-      "description": "AI context & session memory across Cursor, Claude Code, Codex & VS Code: skip cold starts and 100k-token chat pastes by distilling local logs into <1,500-token capsules so your next agent resumes instantly, 100% locally."
+      "description": "AI chat history and session handoff for coding agents: resume session context from Claude Code, Codex, Cursor, VS Code or Antigravity, switch agent without pasting transcripts, and keep session memory in a local capsule under 1,500 tokens."
     },
     {
       "name": "wiredag",
       "source": "./plugins/wiredag",
-      "description": "Visual modular workflow & polyglot DAG for coding agents: skip fragile glue scripts and full reruns. Wire SQL, Python, C++, Rust, Go & Shell modules with 0.0s Arrow caching, 1s A/B replay, and contract/leakage checks—100% locally."
+      "description": "Visual data pipeline & DAG workflow: wire SQL, Python, C++, Rust, Go and Shell scripts into one pipeline, rerun only affected steps via Apache Arrow cache, compare A/B variants, catch data leakage. Local; VS Code, Cursor, Claude Code."
     }
   ]
 }

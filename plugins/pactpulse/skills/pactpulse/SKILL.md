@@ -3,7 +3,7 @@ name: pactpulse
 description: Check 3-way API contract drift (Backend routes <-> OpenAPI 3.x <-> Frontend callers), run local .http/REST/SSE requests with secret masking, and spin up deterministic 127.0.0.1 OpenAPI mock servers with PactPulse.
 ---
 
-# API Client, OpenAPI Drift & Mock · PactPulse
+# API Contract Drift & OpenAPI Mock · PactPulse
 
 Use PactPulse whenever the user wants to:
 1. Scan backend routes (Express, Fastify, Next.js App Router, NestJS, FastAPI, Go Gin) and frontend callers (`fetch`, `axios`) via `pactpulse_scan_endpoints`.
